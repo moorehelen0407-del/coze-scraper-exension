@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Coze Skill Scraper",
+  "version": "1.1",
+  "description": "Scrapes skill data from Coze skills store into a side panel.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://*.coze.cn/*",
+    "https://*.coze.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Scraper Panel"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.coze.cn/*",
+        "https://*.coze.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}

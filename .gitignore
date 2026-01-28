@@ -1,0 +1,15 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Chrome extension specific
+*.crx
+*.pem
+
+# Local ide settings
+.vscode/
+.idea/
+
+# Temp files
+*.log
+tmp/
